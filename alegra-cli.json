@@ -1,12 +1,12 @@
 {
-    "version": "0.11.8",
+    "version": "0.11.9",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/jjuanrivvera/alegra-cli/releases/download/v0.11.8/alegra-cli_0.11.8_windows_amd64.zip",
+            "url": "https://github.com/jjuanrivvera/alegra-cli/releases/download/v0.11.9/alegra-cli_0.11.9_windows_amd64.zip",
             "bin": [
                 "alegra.exe"
             ],
-            "hash": "a8b256551cb05b3e6f6f143f91af0b401612ea1254c32c39a1f0e82033e011a0"
+            "hash": "589285996ccf80b7c3fec9e57d3fcc91ba672337e99c3117834ca67be394b38b"
         }
     },
     "homepage": "https://github.com/jjuanrivvera/alegra-cli",
